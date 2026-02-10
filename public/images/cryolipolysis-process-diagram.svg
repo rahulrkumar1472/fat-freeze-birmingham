@@ -1,0 +1,61 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Cryolipolysis Process Diagram</title>
+  <desc id="desc">Five-stage cryolipolysis process from consultation to review.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef6ff"/>
+      <stop offset="100%" stop-color="#f8fcff"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b78eb"/>
+      <stop offset="100%" stop-color="#0f9fa2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)" rx="36"/>
+  <text x="600" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#0f2742">How Cryolipolysis Works</text>
+  <text x="600" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#3f5e7d">Consultation-first pathway with safety checkpoints</text>
+
+  <g font-family="Arial, sans-serif" font-size="21" fill="#12395d" font-weight="600">
+    <rect x="120" y="220" width="190" height="120" rx="24" fill="white" stroke="#c9dcf6" stroke-width="3"/>
+    <circle cx="152" cy="252" r="18" fill="url(#chip)"/>
+    <text x="152" y="258" text-anchor="middle" fill="white" font-size="14" font-weight="700">1</text>
+    <text x="180" y="257">Consultation</text>
+    <text x="180" y="290" font-size="16" font-weight="400" fill="#486887">Eligibility and goals</text>
+
+    <rect x="355" y="220" width="190" height="120" rx="24" fill="white" stroke="#c9dcf6" stroke-width="3"/>
+    <circle cx="387" cy="252" r="18" fill="url(#chip)"/>
+    <text x="387" y="258" text-anchor="middle" fill="white" font-size="14" font-weight="700">2</text>
+    <text x="414" y="257">Treatment Plan</text>
+    <text x="414" y="290" font-size="16" font-weight="400" fill="#486887">Area and session map</text>
+
+    <rect x="590" y="220" width="190" height="120" rx="24" fill="white" stroke="#c9dcf6" stroke-width="3"/>
+    <circle cx="622" cy="252" r="18" fill="url(#chip)"/>
+    <text x="622" y="258" text-anchor="middle" fill="white" font-size="14" font-weight="700">3</text>
+    <text x="650" y="257">Controlled Cooling</text>
+    <text x="650" y="290" font-size="16" font-weight="400" fill="#486887">Targeted application</text>
+
+    <rect x="825" y="220" width="190" height="120" rx="24" fill="white" stroke="#c9dcf6" stroke-width="3"/>
+    <circle cx="857" cy="252" r="18" fill="url(#chip)"/>
+    <text x="857" y="258" text-anchor="middle" fill="white" font-size="14" font-weight="700">4</text>
+    <text x="885" y="257">Aftercare</text>
+    <text x="885" y="290" font-size="16" font-weight="400" fill="#486887">Recovery guidance</text>
+
+    <rect x="472" y="420" width="255" height="130" rx="24" fill="white" stroke="#c9dcf6" stroke-width="3"/>
+    <circle cx="512" cy="456" r="18" fill="url(#chip)"/>
+    <text x="512" y="462" text-anchor="middle" fill="white" font-size="14" font-weight="700">5</text>
+    <text x="540" y="460">Clinical Review</text>
+    <text x="540" y="494" font-size="16" font-weight="400" fill="#486887">Assess response and next step</text>
+  </g>
+
+  <g stroke="#86b5ec" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M310 280 H345"/>
+    <path d="M545 280 H580"/>
+    <path d="M780 280 H815"/>
+    <path d="M920 340 C920 390 760 430 730 440"/>
+    <path d="M120 340 C120 390 290 430 470 450"/>
+  </g>
+
+  <rect x="120" y="650" width="960" height="130" rx="24" fill="#071a33"/>
+  <text x="600" y="704" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#ffffff" font-weight="700">Consultation required before treatment recommendation</text>
+  <text x="600" y="745" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#b9d7ff">Results vary. Cryolipolysis supports contouring and is not a weight-loss treatment.</text>
+</svg>
